@@ -1,0 +1,1 @@
+Reminder Viewer is a companion app for Student's Reminder (Java, Android). It has no database of its own. Instead, it uses a ContentResolver to list upcoming assignments from Student's Reminder's Content Provider, add a sample task, and delete a task. It demonstrates sharing data between Android apps. Student's Reminder must be installed on the same device.
