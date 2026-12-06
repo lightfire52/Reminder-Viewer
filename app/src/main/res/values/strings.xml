@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Reminder Viewer</string>
+    <string name="reload">Reload</string>
+    <string name="add_sample">Add Sample</string>
+    <string name="delete_first">Delete First</string>
+    <string name="not_found">Student\'s Reminder not found. Is it installed?</string>
+    <string name="no_tasks">No upcoming assignments.</string>
+    <string name="nothing_to_delete">Nothing to delete</string>
+    <string name="task_entry">%1$s\n%2$s · Due %3$s · %4$s\n\n</string>
+</resources>
